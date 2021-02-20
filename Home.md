@@ -15,12 +15,6 @@
 **一:快速入门**
 
 1.引入依赖
-
-    <dependency>
-        <groupId>com.ggzj.encryption</groupId>
-        <artifactId>encryption-spring-boot-starter</artifactId>
-        <version>${最新版本}</version>
-    </dependency>
     
 2.配置加密时使用的秘钥  
 
